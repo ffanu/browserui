@@ -1,0 +1,8 @@
+{
+  "name": "Harmonika Engine DevConsole",
+  "description": "A comprehensive development dashboard for the Trusted Custom Browser project, featuring architecture visualization, roadmap tracking, and real-time fingerprint diagnostics.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
